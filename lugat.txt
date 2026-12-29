@@ -1,0 +1,127 @@
+cd|Ish papkasini almashtirish|Change working directory
+ls l|Fayl va papkalar ro‘yxatini ko‘rish|List files and directories
+pwd|Joriy papka manzilini chiqarish|Print working directory
+rm|Fayl yoki papkani o‘chirish|Delete files or directories
+mv|Fayllarni ko‘chirish yoki nomini o‘zgartirish|Move or rename files
+mkdir|Yangi papka yaratish|Create directory
+cp|Fayldan nusxa olish|Copy files
+find|Fayl qidirish: nom, hajm yoki tur bo‘yicha|Search files by name, size or type
+locate|Indeks orqali fayl qidirish|Search files using an index
+touch|Bo‘sh fayl yaratish yoki vaqtini yangilash|Create empty file or update timestamp
+chmod|Fayl ruxsatlarini o‘zgartirish|Change file permissions
+chown|Fayl egasini o‘zgartirish|Change file ownership
+file|Fayl turini aniqlash|Identify file type
+unzip|ZIP arxivini ochish|Extract ZIP archives
+zip tar|Arxiv yaratish|Create archives
+mount|Fayl tizimini ulash|Mount a filesystem
+umount|Fayl tizimini uzish|Unmount a filesystem
+df du|Disk hajmi va sarfini ko‘rish|Display disk usage
+cat|Fayl matnini o‘qish va birlashtirish|Read and concatenate files
+nano|Terminalda matn tahrirlash|Edit text in terminal
+echo|Matn chiqarish|Print text
+grep|Fayl ichidan matn qidirish|Search text inside files
+clear|Terminal ekranini tozalash|Clear terminal screen
+man|Buyruq qo‘llanmasini o‘qish|Read command manual
+sort|Satrlarni saralash|Sort lines
+bash|Bash qobig‘ini ochish|Start Bash shell
+source|Skriptni joriy qobiqda o‘qish|Load script in current shell
+stty|Terminal parametrlarini sozlash|Configure terminal settings
+export|Muhit o‘zgaruvchisini belgilash|Set environment variable
+which where|Buyruq joylashuvini topish|Locate command path
+exit|Qobiqdan chiqish|Exit shell
+head|Birinchi satrlarni ko‘rish|Show first lines
+tail|Oxirgi satrlarni ko‘rish|Show last lines
+watch|Buyruq natijasini davriy kuzatish|Monitor command output periodically
+tty|Terminal qurilmasi nomi|Show terminal device name
+seq|Sonlar ketma-ketligi|Generate number sequence
+sed awk|Matnni qayta ishlash|Process text streams
+less|Matnni sahifalab o‘qish|Page through text
+history|Buyruqlar tarixini ko‘rish|Show command history
+apt apt-get dpkg flatpak pip pip3 npm|Dastur paketlarini boshqarish|Manage software packages
+systemctl|Tizim xizmatlarini boshqarish|Manage system services
+ps top|Jarayonlarni kuzatish|Monitor processes
+pkill|Jarayonni nomi bilan to‘xtatish|Stop process by name
+pgrep|Jarayonni nomi bilan qidirish|Find process by name
+pstree|Jarayonlar daraxti|Display process tree
+shutdown poweroff|Kompyuterni o‘chirish|Shut down computer
+reboot|Tizimni qayta yuklash|Restart system
+modprobe|Yadro modullarini boshqarish|Manage kernel modules
+userdel|Foydalanuvchini o‘chirish|Delete user
+su|Foydalanuvchini almashtirish|Switch user
+id whoami|Joriy foydalanuvchini aniqlash|Identify current user
+hostname|Kompyuter nomini ko‘rish|Show host name
+who|Tizimga kirgan foydalanuvchilar|List logged-in users
+getent|Tizim ma’lumotnomalarini o‘qish|Query system databases
+date|Sana va vaqt|Display date and time
+ntpdate|Tarmoq vaqtini sinxronlash|Synchronize network time
+gdbus|D-Bus xizmatlari bilan aloqa|Communicate with D-Bus services
+ping|Tarmoq ulanishini tekshirish|Check network connectivity
+ip ifconfig|Tarmoq interfeyslari va IP manzillar|Network interfaces and addresses
+dig nslookup|DNS yozuvlarini tekshirish|Query DNS records
+openvpn|VPN orqali ulanish|Connect to VPN
+nc|TCP va UDP aloqasi|TCP and UDP connections
+ss netstat|Tarmoq soketlarini ko‘rish|Display network sockets
+dhclient|DHCP orqali manzil olish|Request DHCP lease
+traceroute|Tarmoq yo‘lini ko‘rish|Trace network route
+tor-browser|Tor brauzerini ochish|Open Tor browser
+ssh|Masofaviy terminalga ulanish|Connect to remote shell
+scp|SSH orqali fayl nusxalash|Copy files over SSH
+ssh-keygen|SSH kalitlarini boshqarish|Manage SSH keys
+xfreerdp|Masofaviy ish stoli|Remote desktop client
+ftp rclone|Masofaviy fayl almashish|Remote file transfer
+curl|HTTP so‘rovlarini yuborish|Send HTTP requests
+wget|Internetdan fayl yuklab olish|Download files
+curl2py|HTTP so‘rovini Python formatiga o‘tkazish|Convert requests to Python
+python3 python php java node|Dastur yoki skriptni ishga tushirish|Run programs or scripts
+git|Kod versiyalarini boshqarish|Version control
+make|Loyihani yig‘ish|Build project
+code|Kod muharririni ochish|Launch code editor
+codex gemini-cli|Terminaldagi AI yordamchi|Terminal AI assistant
+openjdk|Java ishlab chiqish muhiti|Java development environment
+docker docker-compose|Konteynerlarni boshqarish|Manage containers
+vboxconfig|VirtualBox sozlamalari|Configure VirtualBox
+qemu-system-xtensa|Xtensa tizimi emulyatori|Xtensa system emulator
+adb fastboot scrcpy|Android qurilmasi bilan ishlash|Android device tools
+nmap|Tarmoq va portlar tahlili|Network and port analysis
+spiderfoot|Ochiq manbalar tahlili|Open source intelligence
+wireshark tcpdump|Tarmoq trafigi tahlili|Network traffic analysis
+ffuf gobuster dirsearch feroxbuster|Veb yo‘llari tahlili|Web path analysis
+sqlmap|SQL xavfsizligi tahlili|SQL security testing
+wpscan|WordPress xavfsizligi|WordPress security
+git-dumper|Git repozitoriylari xavfsizligi|Git repository security
+nuclei nikto|Xavfsizlik tekshiruvlari|Security assessments
+arjun|HTTP parametrlari tahlili|HTTP parameter analysis
+whatweb|Veb texnologiyalari tahlili|Web technology identification
+zaproxy burpsuitepro|Veb proksi va HTTP tahlili|Web proxy and HTTP analysis
+katana|Veb sahifalar xaritasi|Website crawling
+juice-shop-start dvwa-start juice-shop|O‘quv veb laboratoriyasi|Web training lab
+nxc|Windows tarmoq auditi|Windows network auditing
+bloodhound-python bloodhound|Katalog ruxsatlari grafigi|Directory permissions graph
+smbclient impacket-smbclient|SMB fayl almashinuvi|SMB file sharing
+evil-winrm|WinRM mijozi|WinRM client
+ldapsearch|LDAP katalogida qidirish|LDAP directory search
+net|Samba tarmoq boshqaruvi|Samba network administration
+rpcclient|RPC mijozi|RPC client
+impacket-ticketer kerbrute krb5-config|Kerberos autentifikatsiyasi|Kerberos authentication
+impacket-smbexec impacket-psexec impacket-wmiexec impacket-atexec|Windows masofaviy boshqaruvi|Windows remote administration
+impacket-mssql|Microsoft SQL mijozi|Microsoft SQL client
+pypykatz secretsdump.py|Windows hisob ma’lumotlari auditi|Windows credential auditing
+klist|Kerberos chiptalari ro‘yxati|List Kerberos tickets
+hashcat john|Parol mustahkamligi auditi|Password strength auditing
+zip2john|ZIP arxiv paroli auditi|ZIP password auditing
+openssl|TLS va sertifikatlar|TLS and certificates
+exiftool|Fayl metama’lumotlarini o‘qish|Read file metadata
+strings|Binar fayldagi matnni ko‘rish|Read strings in binary files
+ilspycmd|.NET dasturlari tahlili|.NET code analysis
+binwalk|Qurilma dasturiy ta’minoti tahlili|Firmware analysis
+base64|Base64 kodlash va dekodlash|Base64 encoding and decoding
+xxd|Baytlarni o‘n oltilikda ko‘rish|View hexadecimal bytes
+zsteg stegcracker|Steganografiya tahlili|Steganography analysis
+objdump|Obyekt fayli tahlili|Object file analysis
+mysql|SQL ma’lumotlar bazasi|SQL database client
+neo4j|Graf ma’lumotlar bazasi|Graph database
+showmount|NFS ulanishlari|NFS mount information
+msfconsole msfvenom|Metasploit laboratoriya vositasi|Metasploit lab tool
+searchsploit|Zaifliklar katalogi|Vulnerability reference catalog
+linpeas|Linux xavfsizlik auditi|Linux security audit
+sliver|Xavfsizlik mashqlari platformasi|Security simulation platform

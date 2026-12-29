@@ -1,0 +1,17 @@
+# Local history, state and exports
+*.sqlite*
+*.db
+*.json
+*.zip
+*.log
+*.history
+.*_history
+index.html
+.env*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
